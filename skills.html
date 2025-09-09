@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Skills & Projects</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: black;
+      margin: 0;
+      padding: 0;
+      color: white;
+    }
+
+    /* Navbar */
+    nav {
+      background: burlywood;
+      padding: 15px 30px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .nav-left {
+      font-weight: bold;
+      color: black;
+      cursor: pointer;
+    }
+
+    .nav-right a {
+      color: black;
+      text-decoration: none;
+      margin-left: 20px;
+      font-weight: bold;
+      transition: 0.3s;
+    }
+
+    .nav-right a:hover {
+      color: white;
+    }
+
+    header {
+      text-align: center;
+      padding: 30px;
+      color: burlywood;
+    }
+
+    h1 {
+      margin: 0;
+    }
+
+    section {
+      width: 90%;
+      max-width: 1000px;
+      margin: 30px auto;
+      padding: 20px;
+      background: #1e1e1e;
+      border-radius: 12px;
+      box-shadow: 0 4px 10px rgba(255,255,255,0.1);
+    }
+
+    h2 {
+      border-bottom: 2px solid burlywood;
+      padding-bottom: 8px;
+      margin-bottom: 20px;
+      color: burlywood;
+    }
+
+    .skills-list {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+      gap: 15px;
+    }
+
+    .skill {
+      background: #2c2c2c;
+      padding: 12px;
+      text-align: center;
+      border-radius: 8px;
+      transition: 0.3s;
+      font-weight: bold;
+      color: white;
+      text-decoration: none;
+      display: block;
+    }
+
+    .skill:hover {
+      background: burlywood;
+      color: black;
+      transform: scale(1.05);
+    }
+
+    .projects {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 20px;
+    }
+
+    .project-card {
+      background: #2c2c2c;
+      padding: 15px;
+      border-radius: 10px;
+      box-shadow: 0 3px 8px rgba(255,255,255,0.1);
+      transition: 0.3s;
+      color: white;
+      cursor: pointer;
+    }
+
+    .project-card:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 6px 12px rgba(255,255,255,0.2);
+    }
+
+    .project-card h3 {
+      color: burlywood;
+      margin-top: 0;
+    }
+
+    footer {
+      text-align: center;
+      padding: 15px;
+      background: burlywood;
+      color: black;
+      margin-top: 30px;
+      font-weight: bold;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Navbar -->
+  <nav>
+    <div class="nav-left" onclick="window.location.href='index.html'">
+      Hashim Khan
+    </div>
+    <div class="nav-right">
+      <a href="index.html">Home</a>
+      <a href="skills.html">Skills</a>
+    </div>
+  </nav>
+
+  <header>
+    <h1>My Skills & Projects</h1>
+  </header>
+
+  <!-- Skills Section -->
+  <section>
+    <h2>Skills</h2>
+    <div class="skills-list">
+      <a class="skill" href="https://developer.mozilla.org/en-US/docs/Web/HTML" target="_blank">HTML</a>
+      <a class="skill" href="https://developer.mozilla.org/en-US/docs/Web/CSS" target="_blank">CSS</a>
+      <a class="skill" href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank">JavaScript</a>
+      <a class="skill" href="https://isocpp.org/get-started" target="_blank">C++</a>
+      <a class="skill" href="https://www.python.org/doc/" target="_blank">Python</a>
+      <a class="skill" href="https://www.geeksforgeeks.org/data-structures/" target="_blank">DSA</a>
+      <a class="skill" href="https://react.dev/" target="_blank">React</a>
+      <a class="skill" href="https://nodejs.org/en/docs" target="_blank">Node.js</a>
+    </div>
+  </section>
+
+  <!-- Projects Section -->
+  <section id="projects">
+    <h2>Projects</h2>
+    <div class="projects">
+      <div class="project-card" onclick="window.open('https://port-folio-c6b1.vercel.app/', '_blank')">
+        <h3>Portfolio Website</h3>
+        <p>A responsive portfolio website to showcase my skills and projects using HTML, CSS, and JavaScript.</p>
+      </div>
+      <div class="project-card" onclick="window.open('https://check-weather-beryl.vercel.app/', '_blank')">
+        <h3>Check Weather</h3>
+        <p>A simple weather checking app using API to display real-time weather information.</p>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <p>© 2025 Hashim Khan | All Rights Reserved</p>
+  </footer>
+
+</body>
+</html>
